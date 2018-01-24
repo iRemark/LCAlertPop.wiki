@@ -1,22 +1,5 @@
-//
-//  ViewController.swift
-//  LCAlertViewExample
-//
-//  Created by lc-macbook pro on 2018/1/23.
-//  Copyright © 2018年 http://www.cnblogs.com/saytome/. All rights reserved.
-//
 
 import UIKit
-
-
-let kSuccessTitle = "Congratulations"
-let kErrorTitle = "Connection error"
-let kNoticeTitle = "Notice"
-let kWarningTitle = "Warning"
-let kInfoTitle = "Info"
-let kSubtitle = "You've just displayed this awesome Pop Up view"
-
-let kDefaultAnimationDuration = 2.0
 
 
 class ViewController: UIViewController {
@@ -174,10 +157,7 @@ class ViewController: UIViewController {
         _ = alert.showCustom("Custom Color", subTitle: "Custom color", color: color, icon: icon!)
     }
     
-    @objc func firstButton() 
-***
-{
+    @objc func firstButton() {
         print("First button tapped")
     }
 }
-
